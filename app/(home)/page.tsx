@@ -10,13 +10,13 @@ const page = () => {
       <div className="absolute bottom-0 right-0 w-[400px] h-[400px] bg-purple-400/20 blur-[140px] rounded-full" />
 
       {/* Content Wrapper */}
-      <section className=" py-8 flex flex-col gap-10">
+      <section className=" py-8  flex flex-col gap-10">
         <Header />
         <div className="justify-center items-center flex flex-col">
           <Hero />
         </div>
 
-        <div className="w-full px-16">
+        <div className="w-full px-5 md:px-16">
           <Card />
         </div>
       </section>
